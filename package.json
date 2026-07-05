@@ -1,0 +1,27 @@
+# Truth App
+
+A safe, verified 21+ connection app.
+
+## Setup
+
+1. Install dependencies:
+```
+npm install
+```
+
+2. Start locally:
+```
+npm start
+```
+
+3. Build for production:
+```
+npm run build
+```
+
+## Supabase
+The app uses Supabase for OTP authentication via an Edge Function proxy.
+Project: https://oeeenddnuezxuxpaywgv.supabase.co
+
+## Deploy
+Deployed automatically via Vercel on every push to main.
